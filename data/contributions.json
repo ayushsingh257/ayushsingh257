@@ -1,6 +1,6 @@
 {
   "username": "ayushsingh257",
-  "updated_at": "2026-11-28T06:54:25.484219+00:00",
+  "updated_at": "2026-11-29T06:19:13.435923+00:00",
   "total_yearly_contributions": 528,
   "current_streak": 0,
   "longest_streak": 39,
@@ -24,41 +24,6 @@
     "2026-11": 2
   },
   "contributions": [
-    {
-      "date": "2025-11-23",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-24",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-25",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-26",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-27",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-28",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-29",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-11-30",
       "count": 0,
@@ -1876,6 +1841,11 @@
     },
     {
       "date": "2026-11-28",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-11-29",
       "count": 0,
       "level": 0
     }
